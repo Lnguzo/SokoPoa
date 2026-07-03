@@ -1,12 +1,15 @@
-
-import './App.css';
-
+import { BrowserRouter, Routes, Route } from 'react-router-dom';
+import Register from './Pages/Register';
+import Login from './Pages/Login';
 
 function App() {
   return (
-    <h1 className="text-4xl font-bold text-blue-500">
-      Tailwind is working!
-    </h1>
+    <BrowserRouter>
+      <Routes>
+        <Route path="/register" element={<Register />} />
+        <Route path="/login" element={<Login />} />
+      </Routes>
+    </BrowserRouter>
   );
 }
 
